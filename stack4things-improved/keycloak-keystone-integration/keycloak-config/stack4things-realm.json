@@ -32,8 +32,8 @@
       "publicClient": false,
       "secret": "REDACTED_OIDC_CLIENT_SECRET",
 
-      "redirectUris": ["http://keystone.keystone.svc.cluster.local:5000/v3/auth/OS-FEDERATION/websso/mapped/redirect"],
-      "webOrigins": ["http://keystone.keystone.svc.cluster.local:5000"],
+      "redirectUris": ["http://keystone.default.svc.cluster.local:5000/v3/auth/OS-FEDERATION/websso/mapped/redirect"],
+      "webOrigins": ["http://keystone.default.svc.cluster.local:5000"],
 
       "standardFlowEnabled": true,
       "implicitFlowEnabled": false,
@@ -94,8 +94,8 @@
 
       "directAccessGrantsEnabled": true,
       "serviceAccountsEnabled": false,
-      "redirectUris": ["https://kubernetes.default.svc.cluster.local"],
-      "webOrigins": ["https://kubernetes.default.svc.cluster.local"],
+      "redirectUris": ["*"],
+      "webOrigins": ["*"],
       "fullScopeAllowed": true,
       "protocolMappers": [
         {
