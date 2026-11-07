@@ -30,7 +30,7 @@
       "protocol": "openid-connect",
 
       "publicClient": false,
-      "secret": "REDACTED_OIDC_CLIENT_SECRET",
+      "secret": "__KEYSTONE_CLIENT_SECRET__",
 
       "redirectUris": [
         "http://localhost:5000/v3/auth/OS-FEDERATION/websso/mapped/redirect"
